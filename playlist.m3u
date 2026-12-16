@@ -44178,3 +44178,8 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030995/1796994575913298_AWCU19_15Dec_India_vs_Thailand_live_landscape_thumb.jpg" group-title="Live Event", India vs Thailand - 15 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
 https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797364470~acl=/*~id=85520445750679241658984562034235~hmac=ca21083b2d60e1e6be47e87ad5b892a259e2102ac5b4bc6c02cf0bb5843d18ad
+
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="Live Event", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [ENG] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797475958~acl=/*~id=13530229849254255838782313360276~hmac=6ccb008f6dfbff35d70a5c6fde9456cf04ba7e1f1734ff5f5888ba69646dfc6b
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="Live Event", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797475958~acl=/*~id=13530229849254255838782313360276~hmac=6ccb008f6dfbff35d70a5c6fde9456cf04ba7e1f1734ff5f5888ba69646dfc6b
