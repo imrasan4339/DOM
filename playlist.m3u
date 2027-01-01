@@ -44244,3 +44244,6 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2912/ENG/std_lrh
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg" group-title="Live Event", Northern Brave vs Central Stags - 30 Dec 2026  [ENG] - Men's Super Smash 2026/27
 https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798658220~acl=/*~id=94514446809633442736281726784259~hmac=0089391c503c70c1a8a9f2c4e85702529f4f8bfc0bb80caf9a0f4ccdb231ec46
+
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="Live Event", Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798845879~acl=/*~id=88966120199090598896609467137611~hmac=1cdf23c47d7c8a09bffdf3fe0dedcedfc673e80c4e806ea03a623cd1fb073d49
